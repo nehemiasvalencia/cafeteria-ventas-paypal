@@ -1,0 +1,109 @@
+ /* Estilos generales */
+ body {
+    font-family: 'Poppins', sans-serif;
+    background: url('http://localhost/Cafeteria/img/login.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    backdrop-filter: blur(8px);
+    margin: 0;
+}
+
+/* Encabezado */
+header {
+    width: 100%;
+    padding: 20px 0;
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    text-align: center;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #6d4c41;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Contenedor principal */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding-top: 80px; /* Para evitar que el contenido quede detrás del header */
+}
+
+/* Tarjeta de registro */
+.card {
+    background: rgba(251, 252, 252, 0.90);
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Estilos del formulario */
+.form-floating {
+    margin-bottom: 15px;
+}
+
+/* Botón de registro */
+.btn-primary {
+    width: 100%;
+    background-color: #6d4c41;
+    border-color: #6d4c41;
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #5d4037;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #4e342e;
+    font-weight: bold;
+}
+/* Enlaces */
+a {
+    color: #6d4c41;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #4e342e;
+}
+
+/* Clase para ocultar elementos */
+.d-none {
+    display: none;
+}
+
+#emailError {
+    display: none;
+    color: red;
+    margin-top: 5px;
+}

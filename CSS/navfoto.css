@@ -1,0 +1,5 @@
+.img-profile {
+    width: 40px; /* Cambia este valor según el tamaño deseado */
+    height: 40px;
+    object-fit: cover;
+  }

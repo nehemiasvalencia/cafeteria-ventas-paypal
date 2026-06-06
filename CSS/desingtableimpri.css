@@ -1,0 +1,87 @@
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    font-family: Arial, sans-serif;
+}
+
+
+h3 {
+    color: #333;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.product-list table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.product-list th {
+    background-color: #4A90E2;
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.product-list td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.product-list tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+.product-list tr:hover {
+    background-color: #e2e8f0;
+    cursor: pointer;
+}
+
+.bnt {
+    display: inline-block;
+    margin: 10px 5px;
+    padding: 10px 20px;
+    color: #fff;
+    background-color: #4A90E2;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.bnt:hover {
+    color: #fff;
+    background-color: #357ABD;
+}
+
+.bnt-imprimir {
+    background-color: #FF6F61;
+}
+
+.bnt-imprimir:hover {
+    background-color: #FF4B47;
+}
+
+
+.b {
+    background-color: #8e5d3b;
+    color: #fff;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    }
+    
+    .b:hover {
+    background-color: #d0a971;
+    }
